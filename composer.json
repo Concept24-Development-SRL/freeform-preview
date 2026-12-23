@@ -1,0 +1,27 @@
+{
+    "name": "concept24/freeform-preview",
+    "description": "Laravel Nova field: live preview + AI edit chat for freeform blockText bands",
+    "keywords": [
+        "laravel",
+        "nova",
+        "field",
+        "freeform"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.4",
+        "laravel/nova": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Concept24\\FreeformPreview\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Concept24\\FreeformPreview\\FieldServiceProvider"
+            ]
+        }
+    }
+}
